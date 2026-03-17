@@ -567,7 +567,7 @@ export default function ViaDcfCalculator() {
               <div className="mb-5 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
                 <div>
                   <h2 className="text-xl font-semibold">Inputs</h2>
-                  <p className="text-sm text-slate-500">Fill in the same sequence shown in the original VIA calculator.</p>
+                  <p className="text-sm text-slate-500">Fill in the same sequence shown in the original calculator.</p>
                 </div>
                 <div className="w-full sm:w-56">
                   <label className="block text-xs font-medium uppercase tracking-wide text-slate-500">Stock Ticker Symbol</label>
